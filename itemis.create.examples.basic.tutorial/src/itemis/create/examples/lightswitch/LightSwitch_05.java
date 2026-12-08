@@ -63,7 +63,7 @@ public class LightSwitch_05 {
 			}
 
 			if (input.equals("s")) {
-				sm.hmi().raiseSwitch();
+				sm.hmi().raiseLightSwitch();
 			} else if (input.equals("b")) {
 				sm.hmi().raiseChangeBrightness();
 			} else if (input.equals("m")) {

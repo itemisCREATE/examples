@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.2/notation" xmlns:sgraph="http://www.yakindu.org/sct/sgraph/2.0.0">
-  <sgraph:Statechart xmi:id="_3AQUYJOAEeWuO-fDDpYHyA" specification="@EventDriven&#xA;&#xA;interface:&#xA;&#x9;in event switch&#xA;&#x9;in event changeBrightness&#xA;&#x9;var brightness: integer" name="_02_DimmableLightSwitch">
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:sgraph="http://www.yakindu.org/sct/sgraph/2.0.0">
+  <sgraph:Statechart xmi:id="_3AQUYJOAEeWuO-fDDpYHyA" specification="@EventDriven&#xA;&#xA;interface:&#xA;&#x9;in event lightSwitch&#xA;&#x9;in event changeBrightness&#xA;&#x9;var brightness: integer" name="_02_DimmableLightSwitch">
     <regions xmi:id="_3AQ7cpOAEeWuO-fDDpYHyA" name="main">
       <vertices xsi:type="sgraph:Entry" xmi:id="_3ASJk5OAEeWuO-fDDpYHyA">
         <outgoingTransitions xmi:id="_3AT-w5OAEeWuO-fDDpYHyA" target="_3ASwp5OAEeWuO-fDDpYHyA"/>
       </vertices>
       <vertices xsi:type="sgraph:State" xmi:id="_3ASwp5OAEeWuO-fDDpYHyA" specification="entry / brightness = 0" name="Off" incomingTransitions="_3AT-w5OAEeWuO-fDDpYHyA _QwgAQJQ6EeWuO-fDDpYHyA">
-        <outgoingTransitions xmi:id="_Er2m0JQzEeWuO-fDDpYHyA" specification="switch /&#xA; brightness = 10" target="_Muq1cJQtEeWuO-fDDpYHyA"/>
+        <outgoingTransitions xmi:id="_Er2m0JQzEeWuO-fDDpYHyA" specification="lightSwitch /&#xA; brightness = 10" target="_Muq1cJQtEeWuO-fDDpYHyA"/>
       </vertices>
       <vertices xsi:type="sgraph:State" xmi:id="_Muq1cJQtEeWuO-fDDpYHyA" name="On" incomingTransitions="_Er2m0JQzEeWuO-fDDpYHyA _CdIbYDeYEeaQIqD3TyMHVw _qexnsJxjEeuu4YMPqKybnQ">
-        <outgoingTransitions xmi:id="_QwgAQJQ6EeWuO-fDDpYHyA" specification="switch " target="_3ASwp5OAEeWuO-fDDpYHyA"/>
+        <outgoingTransitions xmi:id="_QwgAQJQ6EeWuO-fDDpYHyA" specification="lightSwitch " target="_3ASwp5OAEeWuO-fDDpYHyA"/>
         <outgoingTransitions xmi:id="_CdIbYDeYEeaQIqD3TyMHVw" specification="changeBrightness &#xA;    [brightness > 1] / &#xA;    brightness -= 1&#xA;    " target="_Muq1cJQtEeWuO-fDDpYHyA"/>
         <outgoingTransitions xmi:id="_qexnsJxjEeuu4YMPqKybnQ" specification="changeBrightness &#xA;    [brightness &lt;= 1] / &#xA;    brightness = 10&#xA;    " target="_Muq1cJQtEeWuO-fDDpYHyA"/>
       </vertices>
@@ -105,7 +105,7 @@
     <edges xmi:id="_QwhOYJQ6EeWuO-fDDpYHyA" type="Transition" element="_QwgAQJQ6EeWuO-fDDpYHyA" source="_MurcgJQtEeWuO-fDDpYHyA" target="_3ATXspOAEeWuO-fDDpYHyA">
       <children xsi:type="notation:DecorationNode" xmi:id="_QwhOZJQ6EeWuO-fDDpYHyA" type="TransitionExpression">
         <styles xsi:type="notation:ShapeStyle" xmi:id="_QwhOZZQ6EeWuO-fDDpYHyA"/>
-        <layoutConstraint xsi:type="notation:Location" xmi:id="_QwhOZpQ6EeWuO-fDDpYHyA" x="-4" y="27"/>
+        <layoutConstraint xsi:type="notation:Location" xmi:id="_QwhOZpQ6EeWuO-fDDpYHyA" y="49"/>
       </children>
       <styles xsi:type="notation:ConnectorStyle" xmi:id="_QwhOYZQ6EeWuO-fDDpYHyA" routing="Rectilinear" lineColor="4210752"/>
       <styles xsi:type="notation:FontStyle" xmi:id="_QwhOY5Q6EeWuO-fDDpYHyA" fontName="Verdana"/>
@@ -115,7 +115,7 @@
     <edges xmi:id="_CdMFwDeYEeaQIqD3TyMHVw" type="Transition" element="_CdIbYDeYEeaQIqD3TyMHVw" source="_MurcgJQtEeWuO-fDDpYHyA" target="_MurcgJQtEeWuO-fDDpYHyA">
       <children xsi:type="notation:DecorationNode" xmi:id="_CdNT4DeYEeaQIqD3TyMHVw" type="TransitionExpression">
         <styles xsi:type="notation:ShapeStyle" xmi:id="_CdNT4TeYEeaQIqD3TyMHVw"/>
-        <layoutConstraint xsi:type="notation:Location" xmi:id="_CdNT4jeYEeaQIqD3TyMHVw" x="-75" y="26"/>
+        <layoutConstraint xsi:type="notation:Location" xmi:id="_CdNT4jeYEeaQIqD3TyMHVw" x="-86" y="27"/>
       </children>
       <styles xsi:type="notation:ConnectorStyle" xmi:id="_CdMFwTeYEeaQIqD3TyMHVw" routing="Rectilinear" lineColor="4210752"/>
       <styles xsi:type="notation:FontStyle" xmi:id="_CdMs0DeYEeaQIqD3TyMHVw" fontName="Verdana"/>
@@ -124,7 +124,7 @@
     <edges xmi:id="_qey10JxjEeuu4YMPqKybnQ" type="Transition" element="_qexnsJxjEeuu4YMPqKybnQ" source="_MurcgJQtEeWuO-fDDpYHyA" target="_MurcgJQtEeWuO-fDDpYHyA">
       <children xsi:type="notation:DecorationNode" xmi:id="_qey11JxjEeuu4YMPqKybnQ" type="TransitionExpression">
         <styles xsi:type="notation:ShapeStyle" xmi:id="_qey11ZxjEeuu4YMPqKybnQ"/>
-        <layoutConstraint xsi:type="notation:Location" xmi:id="_qey11pxjEeuu4YMPqKybnQ" x="-75" y="-29"/>
+        <layoutConstraint xsi:type="notation:Location" xmi:id="_qey11pxjEeuu4YMPqKybnQ" x="-82" y="-29"/>
       </children>
       <styles xsi:type="notation:ConnectorStyle" xmi:id="_qey10ZxjEeuu4YMPqKybnQ" routing="Rectilinear" lineColor="4210752"/>
       <styles xsi:type="notation:FontStyle" xmi:id="_qey105xjEeuu4YMPqKybnQ" fontName="Verdana"/>

@@ -41,12 +41,12 @@
 <p>If something happens then the statechart may change its state. Each state can have outgoing transitions. These transitions connect two states and have a direction which is indicated by the arrow head. Our light switch states are mutually connected by transitions. These transitions are directed and define how state changes (state transitions) can occur under which conditions. Here, the light switch simply defines that 
   <span id="MAIN_OFF" class="y-state">Off</span> and 
   <span id="MAIN_ON" class="y-state">On</span> are toggled whenever a 
-  <span id="switch" class="y-do-raise">switch</span> event occurs. As the state machine only reacts in response to events, it is called 
+  <span id="lightSwitch" class="y-do-raise">lightSwitch</span> event occurs. As the state machine only reacts in response to events, it is called 
   <em>event driven</em>.
 </p>
 <p></p><div class="info"><p></p>
 <p>Events typically occur in the environment of the statechart’s entity. To simulate this environment and to play with the light switch you can interactively trigger events e.g. by clicking on interactive elements like  
-  <span id="switch" class="y-do-raise">switch</span>.
+  <span id="lightSwitch" class="y-do-raise">lightSwitch</span>.
 </p>
       <p>
         <img class="small"
@@ -76,7 +76,7 @@
   <strong>dimming</strong> functionality. The light switch supports ten different dimming levels. It still defines the states 
   <span id="MAIN_OFF" class="y-state">Off</span> and 
   <span id="MAIN_ON" class="y-state">On</span> with mutual transitions which are triggered by 
-  <span id="switch" class="y-do-raise">switch</span> events.
+  <span id="lightSwitch" class="y-do-raise">lightSwitch</span> events.
 </p>
 <p>To handle the dimming functionality the light switch statechart defines two additional elements:</p>
 <ul>
@@ -99,7 +99,7 @@
     <span id="MAIN_OFF" class="y-state">Off</span> is entered. 
   </li>
   <li>When the light 
-    <span id="switch" class="y-do-raise">switches</span> from 
+    <span id="lightSwitch" class="y-do-raise">switches</span> from 
     <span id="MAIN_OFF" class="y-state">Off</span> to 
     <span id="MAIN_ON" class="y-state">On</span> then the 
     <span id="brightness" class="y-variable">brightness</span> must be set to the maximum value of 10.
@@ -205,7 +205,7 @@
   <span id="lum_sensor.bright" class="y-do-raise">lum_sensor.bright</span> interfering, the 
   <span id="MODES_AUTOMATIC_MODES_LIGHT_SENSING_R1_DARK" class="y-state">Dark</span> state is reached and the light is turned on. The analogous happens in the morning when the first light of the day is close. The twilight switch is also robust against short disruptions like overshadowing the sensor during the day or illuminating it briefly by a car’s headlamps during the night.
 </p>
-<p>An important requirement is that any of the automatic modes can be interrupted at any time by manually operating the light switch via <button class="y-do-raise" id="hmi.switch" type="button">switch</button>. When the user later raises a <button class="y-do-raise" id="hmi.toggleMode" type="button">mode</button> event, the state machine should return to that particular sub state somewhere down in the 
+<p>An important requirement is that any of the automatic modes can be interrupted at any time by manually operating the light switch via <button class="y-do-raise" id="hmi.lightSwitch" type="button">lightSwitch</button>. When the user later raises a <button class="y-do-raise" id="hmi.toggleMode" type="button">mode</button> event, the state machine should return to that particular sub state somewhere down in the 
   <span id="MODES_AUTOMATIC" class="y-state">Automatic</span> composite state that was active before the manual intervention. Similarly, when toggling between 
   <span id="MODES_AUTOMATIC_MODES_LIGHT_SENSING" class="y-state">Light Sensing</span> and 
   <span id="MODES_AUTOMATIC_MODES_MOTION_SENSING" class="y-state">Motion Sensing</span> the state machine should remember the respective active sub state and return there when control is turned back.

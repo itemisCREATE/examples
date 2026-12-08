@@ -38,7 +38,7 @@ public class LightSwitch_03 {
 			}
 
 			if (input.equals("s")) {
-				sm.raiseSwitch();
+				sm.raiseLightSwitch();
 			} else if (input.equals("b")) {
 				sm.raiseChangeBrightness();
 			} else if (input.equals("m")) {

@@ -20,7 +20,7 @@ public class LightSwitch_02 {
 			String input = br.readLine();
 
 			if (input.equals("s")) {
-				sm.raiseSwitch();
+				sm.raiseLightSwitch();
 			} else if (input.equals("b")) {
 				sm.raiseChangeBrightness();
 			} else if (input.equals("e")) {

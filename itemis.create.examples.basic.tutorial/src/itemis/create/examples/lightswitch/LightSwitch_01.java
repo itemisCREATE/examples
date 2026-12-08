@@ -10,7 +10,7 @@ public class LightSwitch_01 {
 		sm.enter();
 
 		for (int i = 0; i < 10; i++) {
-			sm.raiseSwitch();;
+			sm.raiseLightSwitch();;
 
 			if (sm.isStateActive(_01_LightSwitch.State.MAIN_ON)) {
 				System.out.println("Light is On");
